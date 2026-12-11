@@ -1,0 +1,230 @@
+{
+  "document_title": "ApexNova Technologies Employee Handbook (2026 Edition)",
+  "version": "2026.1",
+  "sections": [
+    {
+      "section_id": "Section 1.1",
+      "category": "Leave",
+      "title": "Annual Earned Leave (AL)",
+      "ambiguous_on": [
+        "employee_grade",
+        "tenure_months"
+      ],
+      "rules": {
+        "L1-L2": {
+          "annual_days": 18,
+          "max_carry_forward": 5,
+          "min_notice_days": 7
+        },
+        "L3-L4": {
+          "annual_days": 22,
+          "max_carry_forward": 8,
+          "min_notice_days": 10
+        },
+        "L5+": {
+          "annual_days": 26,
+          "max_carry_forward": 10,
+          "min_notice_days": 14
+        }
+      },
+      "content": "Full-time employees accrue Annual Earned Leave monthly starting from date of joining. Grades L1-L2 receive 18 days/year (max 5 days carry-forward); Grades L3-L4 receive 22 days/year (max 8 days carry-forward); Grades L5 and above receive 26 days/year (max 10 days carry-forward). Carry-forward beyond the cap lapses on March 31 unless an exception HR ticket is approved by the Department Head."
+    },
+    {
+      "section_id": "Section 1.2",
+      "category": "Leave",
+      "title": "Sick & Wellness Leave (SL)",
+      "ambiguous_on": [
+        "consecutive_days"
+      ],
+      "rules": {
+        "all_grades": {
+          "annual_days": 12,
+          "medical_cert_threshold_days": 3,
+          "carry_forward": 0
+        }
+      },
+      "content": "All full-time employees are entitled to 12 days of paid Sick & Wellness Leave per calendar year. Unused sick leave does not carry forward and cannot be encashed. Absences of 3 or more consecutive working days require a registered medical practitioner's certificate uploaded within 48 hours of return."
+    },
+    {
+      "section_id": "Section 1.3",
+      "category": "Leave",
+      "title": "Parental & Caregiver Leave",
+      "ambiguous_on": [
+        "parent_role",
+        "tenure_months"
+      ],
+      "rules": {
+        "primary_caregiver": {
+          "weeks": 26,
+          "min_tenure_months": 6,
+          "paid_percentage": 100
+        },
+        "secondary_caregiver": {
+          "weeks": 4,
+          "min_tenure_months": 3,
+          "paid_percentage": 100
+        }
+      },
+      "content": "Employees with at least 6 months of continuous service are eligible for 26 weeks of 100% paid Primary Caregiver Leave (maternity/adoption). Employees with at least 3 months of service are eligible for 4 weeks of 100% paid Secondary Caregiver Leave (paternity/partner), to be utilized within 6 months of childbirth or adoption."
+    },
+    {
+      "section_id": "Section 2.1",
+      "category": "Travel",
+      "title": "Hotel & Lodging Reimbursement Limits",
+      "ambiguous_on": [
+        "travel_type",
+        "employee_grade"
+      ],
+      "rules": {
+        "Domestic": {
+          "L1-L2": {
+            "max_per_night_usd": 140,
+            "currency": "USD"
+          },
+          "L3-L4": {
+            "max_per_night_usd": 200,
+            "currency": "USD"
+          },
+          "L5+": {
+            "max_per_night_usd": 280,
+            "currency": "USD"
+          }
+        },
+        "International": {
+          "L1-L2": {
+            "max_per_night_usd": 250,
+            "currency": "USD"
+          },
+          "L3-L4": {
+            "max_per_night_usd": 340,
+            "currency": "USD"
+          },
+          "L5+": {
+            "max_per_night_usd": 450,
+            "currency": "USD"
+          }
+        }
+      },
+      "content": "Hotel reimbursement caps apply per night excluding local occupancy taxes. For Domestic travel: L1-L2 up to $140/night, L3-L4 up to $200/night, L5+ up to $280/night. For International travel: L1-L2 up to $250/night, L3-L4 up to $340/night, L5+ up to $450/night. Rates exceeding the cap by up to 20% during peak conference windows require pre-approval via an HR/Travel exception ticket."
+    },
+    {
+      "section_id": "Section 2.2",
+      "category": "Travel",
+      "title": "Daily Meal Per Diem & Incidentals",
+      "ambiguous_on": [
+        "travel_type"
+      ],
+      "rules": {
+        "Domestic": {
+          "daily_per_diem_usd": 55,
+          "receipt_required_above_usd": 25
+        },
+        "International": {
+          "daily_per_diem_usd": 95,
+          "receipt_required_above_usd": 30
+        }
+      },
+      "content": "Employees on official business travel receive a flat daily meal allowance: $55/day for Domestic travel and $95/day for International travel. Itemized receipts are mandatory for any single meal expense above $25 (Domestic) or $30 (International). Alcohol and minibar charges are strictly non-reimbursable."
+    },
+    {
+      "section_id": "Section 2.3",
+      "category": "Travel",
+      "title": "Flight Class & Advance Booking Policy",
+      "ambiguous_on": [
+        "flight_duration_hours",
+        "employee_grade"
+      ],
+      "rules": {
+        "under_6_hours": {
+          "L1-L4": "Economy",
+          "L5+": "Premium Economy"
+        },
+        "6_hours_or_more": {
+          "L1-L2": "Economy",
+          "L3-L4": "Premium Economy",
+          "L5+": "Business"
+        }
+      },
+      "content": "All flights must be booked at least 14 days in advance via the corporate travel portal. For flights under 6 hours: L1-L4 fly Economy and L5+ qualify for Premium Economy. For flights of 6 hours or longer: L1-L2 fly Economy, L3-L4 qualify for Premium Economy, and L5+ qualify for Business Class."
+    },
+    {
+      "section_id": "Section 3.1",
+      "category": "Benefits",
+      "title": "Health Insurance & Dependent Coverage",
+      "ambiguous_on": [
+        "plan_tier",
+        "dependents"
+      ],
+      "rules": {
+        "employee_only": {
+          "company_coverage_pct": 100,
+          "annual_deductible_usd": 500
+        },
+        "family_floater": {
+          "company_coverage_pct": 85,
+          "annual_deductible_usd": 1000,
+          "max_dependents": 4
+        }
+      },
+      "content": "ApexNova covers 100% of medical, dental, and vision premiums for the employee ($500 annual deductible). Employees may add up to 4 eligible dependents (spouse/domestic partner and children under 26) under the Family Floater plan, where the company subsidizes 85% of the dependent premium ($1,000 family deductible)."
+    },
+    {
+      "section_id": "Section 3.2",
+      "category": "Benefits",
+      "title": "Learning & Development (L&D) Stipend",
+      "ambiguous_on": [
+        "employment_type",
+        "tenure_months"
+      ],
+      "rules": {
+        "full_time_confirmed": {
+          "annual_budget_usd": 1500,
+          "min_tenure_months": 3
+        },
+        "probation_or_intern": {
+          "annual_budget_usd": 0
+        }
+      },
+      "content": "Confirmed full-time employees who have completed their 3-month probation period receive an annual L&D stipend of $1,500 for job-related certifications, conferences, or university courses. Interns and employees still on probation are ineligible. Unused L&D funds expire on December 31."
+    },
+    {
+      "section_id": "Section 3.3",
+      "category": "Benefits",
+      "title": "Home Office & Hybrid Work Allowance",
+      "ambiguous_on": [
+        "work_mode"
+      ],
+      "rules": {
+        "Remote": {
+          "one_time_setup_usd": 800,
+          "monthly_internet_usd": 50
+        },
+        "Hybrid": {
+          "one_time_setup_usd": 400,
+          "monthly_internet_usd": 30
+        },
+        "On-Site": {
+          "one_time_setup_usd": 0,
+          "monthly_internet_usd": 0
+        }
+      },
+      "content": "Designated Remote employees receive a one-time ergonomic home-office setup reimbursement of $800 plus $50/month for internet. Hybrid employees (2-3 days on-site) receive $400 one-time setup plus $30/month for internet. Full-time On-Site staff are not eligible for home office allowances."
+    },
+    {
+      "section_id": "Section 4.1",
+      "category": "Escalation",
+      "title": "Policy Exceptions & HR Service Desk Tickets",
+      "ambiguous_on": [],
+      "rules": {
+        "sla_hours": 48,
+        "valid_ticket_types": [
+          "Leave Carry-Forward Exception",
+          "Travel Cap Override",
+          "Dependent Enrollment",
+          "L&D Pre-Approval"
+        ]
+      },
+      "content": "Any policy exception (such as leave carry-forward above caps, travel rate overrides, late dependent enrollment, or L&D course pre-approval) requires logging an official HR Policy Ticket. Standard SLA is 48 business hours. Tickets must specify Employee ID, Policy Section ID, and business justification."
+    }
+  ]
+}

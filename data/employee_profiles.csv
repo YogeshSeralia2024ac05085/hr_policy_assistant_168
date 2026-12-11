@@ -1,0 +1,9 @@
+emp_id,name,department,grade,tenure_months,work_mode,employment_type,annual_leave_balance,sick_leave_balance,ld_remaining_usd
+EMP101,Aarav Sharma,Engineering,L2,14,Hybrid,Full-Time,11,9,1500
+EMP102,Priya Nair,Product,L4,28,Remote,Full-Time,16,12,750
+EMP103,Rohan Verma,Sales,L5,42,Hybrid,Full-Time,21,10,1500
+EMP104,Meera Iyer,Design,L1,2,On-Site,Probation,3,2,0
+EMP105,Kabir Menon,Finance,L3,19,Hybrid,Full-Time,14,8,1200
+EMP106,Ananya Das,Operations,L6,55,Remote,Full-Time,24,11,1500
+EMP107,Vikram Rao,Engineering,L3,5,Hybrid,Full-Time,9,5,1500
+EMP108,Sneha Kulkarni,Marketing,L2,11,Remote,Full-Time,12,12,900

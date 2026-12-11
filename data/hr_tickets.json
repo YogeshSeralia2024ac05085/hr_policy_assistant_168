@@ -1,0 +1,11 @@
+[
+  {
+    "ticket_id": "HR-2026-1001",
+    "emp_id": "EMP102",
+    "section_id": "Section 2.1",
+    "ticket_type": "Travel Cap Override",
+    "details": "Requesting $380/night hotel rate in London for Q3 Product Summit (exceeds $340 L4 international cap by 11.7%).",
+    "status": "Approved",
+    "created_at": "2026-11-18T10:30:00Z"
+  }
+]
