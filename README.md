@@ -1,4 +1,4 @@
-# HR Policy Assistant (Group 168 — Phase I)
+# HR Policy Assistant (Group 168)
 
 Task-oriented conversational AI assistant for **ApexNova Technologies** answering Leave, Travel, and Benefits questions grounded in the Employee Handbook with exact section citations, multi-turn state tracking, ambiguity clarification, and mock HR ticket creation.
 
